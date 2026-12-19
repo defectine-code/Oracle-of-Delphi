@@ -169,7 +169,7 @@ export const giveawayEndHandler = {
                                 inline: true
                             },
                             {
-                                name: '🏆 Winners',
+                                name: '.𖥔 ݁ ˖ Congratulations!',
                                 value: winners.length > 0 
                                     ? winners.map(id => `<@${id}>`).join(', ')
                                     : 'No valid entries',
@@ -190,7 +190,7 @@ export const giveawayEndHandler = {
             await interaction.reply({
                 embeds: [
                     successEmbed(
-                        `Giveaway Ended ✅`,
+                        `✿ The gods have chosen `,
                         `The giveaway has been ended and ${winners.length} winner(s) have been selected!`
                     )
                 ],
