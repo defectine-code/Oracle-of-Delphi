@@ -74,7 +74,7 @@ export const giveawayJoinHandler = {
                 await interaction.reply({
                     embeds: [
                         successEmbed(
-                            'Success! You have entered the giveaway! 🎉',
+                            '𓏲﹕may the odds be in your favour ﹕⸝⸝',
                             `Good luck! There are now ${participants.length} entry/entries.`
                         )
                     ],
