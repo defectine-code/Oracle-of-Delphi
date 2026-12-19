@@ -148,8 +148,8 @@ export const giveawayEndHandler = {
             const updatedRow = createGiveawayButtons(true);
 
             await interaction.message.edit({
-                content: '🎉 **GIVEAWAY ENDED** 🎉',
-                embeds: [updatedEmbed],
+                content: ' ✿ the gods have chosen ⋆.˚',
+                embeds: [https://cdn.discordapp.com/attachments/1482754829314162689/1548587721285439508/Untitled1571_20260913131337.png?ex=6b282474&is=6b26d2f4&hm=4b290aa45a1cb533281e8e6849e5962a91465f7c50eb3f371c946a692a076bfd&],
                 components: [updatedRow]
             });
 
